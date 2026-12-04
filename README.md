@@ -135,3 +135,21 @@ node index.js delete missing.txt
 
 ![N3 Error Handling](set1/n3-file-manager/screenshots/n3_error_handling.png)
 
+---
+
+## Set 2 Activities
+
+### N4 – Basic HTTP Server
+
+[Open N4 Folder](set2/n4-server)
+
+- Create a basic HTTP server using Node.js built-in HTTP module.
+- Handle Home, About, and Contact routes.
+- Display a 404 error for unknown routes.
+- Use appropriate HTTP status codes and Content-Type headers.
+
+### How to Run N4
+
+```bash
+cd set2/n4-server
+node server.js
