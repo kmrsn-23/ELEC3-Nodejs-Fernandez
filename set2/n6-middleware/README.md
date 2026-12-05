@@ -38,3 +38,11 @@ The screenshots folder contains the API endpoint test results and middleware log
 ## Explanation
 
 See N6_answers.docx for the explanation of middleware and its role in the request-response cycle.
+
+## Middleware Request Flow
+
+1. A client sends an HTTP request.
+2. The logger middleware records the method, URL, and date/time.
+3. The JSON middleware sets the response Content-Type header.
+4. The next() function passes control to the next middleware.
+5. The route handler processes the request and sends the JSON response.
