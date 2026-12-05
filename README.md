@@ -135,3 +135,57 @@ node index.js delete missing.txt
 
 ![N3 Error Handling](set1/n3-file-manager/screenshots/n3_error_handling.png)
 
+---
+
+## Set 2 Activities
+
+### N4 – Basic HTTP Server
+
+[Open N4 Folder](set2/n4-server)
+
+- Create a basic HTTP server using Node.js built-in HTTP module.
+- Handle Home, About, and Contact routes.
+- Display a 404 error for unknown routes.
+- Use appropriate HTTP status codes and Content-Type headers.
+
+### How to Run N4
+
+```bash
+cd set2/n4-server
+node server.js
+
+### N5 – REST-style API
+
+[Open N5 Folder](set2/n5-api)
+
+- Create a REST-style API using Node.js built-in HTTP module.
+- Manage student records using an array.
+- Implement GET, POST, PUT, and DELETE methods.
+- Return JSON responses with appropriate HTTP status codes.
+
+### How to Run N5
+
+```bash
+cd set2/n5-api
+node server.js
+```
+
+Server URL: `http://localhost:8001`
+
+### N5 API Endpoints
+
+| Method | Endpoint            | Description       |
+|--------|---------------------|-------------------|
+| GET    | `/api/students`     | Get all students  |
+| GET    | `/api/students/:id` | Get student by ID |
+| POST   | `/api/students`     | Add a student     |
+| PUT    | `/api/students/:id` | Update a student  |
+| DELETE | `/api/students/:id` | Delete a student  |
+
+### N5 Screenshots
+
+![N5 Terminal Tests](set2/n5-api/screenshots/N5_Terminal_Tests.png)
+
+![N5 Get All Students](set2/n5-api/screenshots/N5_GET_All_Students.png)
+
+![N5 Get Student By ID](set2/n5-api/screenshots/N5_GET_Student_By_ID.png)

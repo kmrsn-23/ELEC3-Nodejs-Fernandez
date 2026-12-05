@@ -1,0 +1,3 @@
+N6 – Middleware Explanation
+Middleware is a function that runs between the incoming request and the final route handler. It can inspect or modify the request and response before the server sends a result. In this activity, the logger middleware runs whenever a request enters the server. It displays the HTTP method, requested URL, and date and time in the terminal. The JSON middleware sets the Content-Type header to application/json for API responses. Each middleware calls next() so the request can continue to the next middleware or route handler. After the route handler processes the request, the server sends the JSON response back to the client.
+
